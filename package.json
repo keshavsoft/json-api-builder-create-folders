@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-folders",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "description": "Create folders stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
