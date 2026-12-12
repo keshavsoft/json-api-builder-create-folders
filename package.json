@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-folders",
-  "version": "1.2.2",
+  "version": "1.2.4",
   "description": "Create folders stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -37,6 +37,6 @@
   },
   "homepage": "https://keshavsoft.github.io/json-api-builder-create-folders/",
   "devDependencies": {
-    "json-api-builder-input": "^1.1.1"
+    "json-api-builder-input": "^1.2.1"
   }
 }
