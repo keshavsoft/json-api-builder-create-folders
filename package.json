@@ -36,7 +36,5 @@
     "url": "https://github.com/keshavsoft/json-api-builder-create-folders/issues"
   },
   "homepage": "https://keshavsoft.github.io/json-api-builder-create-folders/",
-  "devDependencies": {
-    "json-api-builder-input": "^1.7.2"
-  }
+  "devDependencies": {}
 }
