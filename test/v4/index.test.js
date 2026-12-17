@@ -2,7 +2,7 @@ import test from "node:test";
 import fs from "node:fs";
 import path from "node:path";
 
-import builderInput from "json-api-builder-input";
+import tree from "./tree.json" with {type: "json"};
 import createFolders from "../../src/index.js";
 
 test("V3 creates the folder tree from json-api-builder-input V1", () => {
@@ -11,7 +11,7 @@ test("V3 creates the folder tree from json-api-builder-input V1", () => {
 
     try {
         const result = createFolders({
-            tree: builderInput?.content?.treeJson,
+            tree,
             outputRoot
         });
     } finally {
